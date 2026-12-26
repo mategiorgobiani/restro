@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="auth-guard.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Product</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .size-options {
+            display: flex !important;
+            gap: 12px !important;
+            margin-top: 15px !important;
+        }
+
+        .size-btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 55px !important;
+            height: 50px !important;
+            background: white !important;
+            color: black !important;
+            border: 1px solid #ccc !important;
+            cursor: pointer !important;
+            font-size: 15px !important;
+        }
+
+        .size-btn.active {
+            background: black !important;
+            color: white !important;
+            border-color: black !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER 200 GEL
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="logo">NOIRÉ<span>.</span></a>
+        <nav>
+            <a href="index.html#new">NEW ARRIVALS</a>
+            <a href="index.html#men">MEN</a>
+            <a href="index.html#women">WOMEN</a>
+            <a href="index.html#about">ABOUT</a>
+        </nav>
+        <a href="index.html" class="back-home">BACK TO STORE</a>
+    </header>
+
+    <main class="product-detail">
+        <div class="detail-image">
+            <img id="detailImage" src="" alt="Product">
+        </div>
+
+        <div class="detail-info">
+            <p class="eyebrow">NOIRÉ COLLECTION</p>
+            <h1 id="detailName">Product Name</h1>
+            <p class="detail-price" id="detailPrice">0 GEL</p>
+
+            <p class="detail-description">
+                Designed for everyday wear. A clean silhouette,
+                premium feel and modern streetwear aesthetic.
+            </p>
+
+            <div class="detail-option">
+                <p>SELECT SIZE</p>
+                <div class="size-options">
+                    <button type="button" class="size-btn" data-size="S">S</button>
+                    <button type="button" class="size-btn active" data-size="M">M</button>
+                    <button type="button" class="size-btn" data-size="L">L</button>
+                    <button type="button" class="size-btn" data-size="XL">XL</button>
+                </div>
+            </div>
+
+            <div class="detail-option">
+                <p>QUANTITY</p>
+                <div class="quantity-control">
+                    <button id="minusBtn" type="button">−</button>
+                    <span id="quantity">1</span>
+                    <button id="plusBtn" type="button">+</button>
+                </div>
+            </div>
+
+            <button id="detailAddBtn" class="detail-add-btn" type="button">
+                ADD TO BAG
+            </button>
+
+            <a href="index.html#new" class="continue-shopping">
+                ← CONTINUE SHOPPING
+            </a>
+        </div>
+    </main>
+
+    <script src="product-page.js"></script>
+
+</body>
+</html>
+

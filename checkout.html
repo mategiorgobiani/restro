@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="auth-guard.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOIRÉ | Checkout</title>
+
+    <link rel="stylesheet" href="./checkout.css">
+</head>
+
+<body>
+
+    <header class="checkout-header">
+        <a href="index.html" class="logo">NOIRÉ.</a>
+        <span>SECURE CHECKOUT</span>
+    </header>
+
+    <main class="checkout-container">
+
+        <section class="checkout-form">
+
+            <h1>Checkout</h1>
+
+            <form id="checkoutForm">
+
+                <h2>Contact Information</h2>
+
+                <input
+                    id="name"
+                    type="text"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    id="email"
+                    type="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    id="phone"
+                    type="tel"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <h2>Shipping Address</h2>
+
+                <input
+                    id="city"
+                    type="text"
+                    placeholder="City"
+                    required
+                >
+
+                <input
+                    id="street"
+                    type="text"
+                    placeholder="Street Address"
+                    required
+                >
+
+                <input
+                    id="apartment"
+                    type="text"
+                    placeholder="Apartment (Optional)"
+                >
+
+                <h2>Payment Method</h2>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="tbc"
+                        required
+                    >
+                    <span>TBC Bank</span>
+                </label>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="bog"
+                        required
+                    >
+                    <span>Bank of Georgia</span>
+                </label>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="cash"
+                        required
+                    >
+                    <span>Cash on Delivery</span>
+                </label>
+
+                <div
+                    id="cardNotice"
+                    class="card-notice"
+                    style="display: none;"
+                >
+                    <p>
+                        You will be redirected to your selected bank's
+                        secure payment page.
+                    </p>
+                </div>
+
+                <button type="submit" id="placeOrder">
+                    PLACE ORDER
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="order-summary">
+
+            <h2>Your Order</h2>
+
+            <div id="checkoutItems"></div>
+
+            <div class="total">
+                <span>Total</span>
+                <strong id="checkoutTotal">0.00 GEL</strong>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./checkout.js"></script>
+
+</body>
+</html>

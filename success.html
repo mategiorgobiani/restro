@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="auth-guard.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Order Confirmed</title>
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">NOIRÉ.</a>
+        <span class="header-label">ORDER CONFIRMATION</span>
+    </header>
+
+    <main class="container">
+
+        <div class="success-icon">✓</div>
+
+        <p class="eyebrow">THANK YOU FOR YOUR ORDER</p>
+        <h1>Order Confirmed.</h1>
+        <p class="subtitle">
+            Your order has been received successfully.
+            We will contact you to confirm delivery details.
+        </p>
+
+        <section class="order-card">
+
+            <div class="order-top">
+                <div>
+                    <span class="small-label">ORDER NUMBER</span>
+                    <h2 id="orderId">Loading...</h2>
+                </div>
+
+                <span class="status">RECEIVED</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Customer Information</h3>
+
+            <div class="info-row">
+                <span>Name</span>
+                <strong id="customerName">—</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Email</span>
+                <strong id="customerEmail">—</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Phone</span>
+                <strong id="customerPhone">—</strong>
+            </div>
+
+            <div class="info-row">
+                <span>City</span>
+                <strong id="customerCity">—</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Address</span>
+                <strong id="customerAddress">—</strong>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Order Items</h3>
+
+            <div id="orderItems"></div>
+
+            <div class="divider"></div>
+
+            <div class="info-row">
+                <span>Payment Method</span>
+                <strong id="paymentMethod">—</strong>
+            </div>
+
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="orderTotal">0.00 GEL</strong>
+            </div>
+
+        </section>
+
+        <p class="bottom-note">
+            Thank you for choosing NOIRÉ.
+        </p>
+
+        <a href="index.html" class="home-button">
+            CONTINUE SHOPPING
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NOIRÉ. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="success.js"></script>
+</body>
+</html>

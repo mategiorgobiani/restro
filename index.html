@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="auth-guard.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Modern Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER 200 GEL
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="logo">NOIRÉ<span>.</span></a>
+
+        <nav>
+            <a href="#new">NEW ARRIVALS</a>
+            <a href="#men">MEN</a>
+            <a href="#women">WOMEN</a>
+            <a href="#about">ABOUT</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="searchBtn">SEARCH</button>
+
+            <a href="account.html" id="accountLink" class="account-link">
+                MY ACCOUNT
+            </a>
+
+            <button id="cartBtn">
+                BAG (<span id="cartCount">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <div class="search-panel" id="searchPanel">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button id="closeSearch">CLOSE</button>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p>NEW SEASON · NEW ENERGY</p>
+            <h1>DEFINED BY<br>YOUR STYLE.</h1>
+            <a href="#new" class="hero-button">EXPLORE COLLECTION</a>
+        </div>
+    </section>
+
+    <section class="collection" id="new">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE LATEST DROP</p>
+                <h2>New Arrivals</h2>
+            </div>
+            <p>Modern essentials. Timeless attitude.</p>
+        </div>
+
+        <div class="product-grid" id="men">
+
+            <article class="product-card" data-name="Essential Oversized Tee">
+                <a href="product.html?id=1" class="product-image">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900" alt="Essential Oversized Tee">
+                </a>
+                <div class="product-info">
+                    <div>
+                        <a href="product.html?id=1">
+                            <h3>Essential Oversized Tee</h3>
+                        </a>
+                        <p>89 GEL</p>
+                    </div>
+                    <button class="add-to-cart" data-id="1">+</button>
+                </div>
+            </article>
+
+            <article class="product-card" id="women" data-name="Urban Street Jacket">
+                <a href="product.html?id=2" class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=900" alt="Urban Street Jacket">
+                </a>
+                <div class="product-info">
+                    <div>
+                        <a href="product.html?id=2">
+                            <h3>Urban Street Jacket</h3>
+                        </a>
+                        <p>189 GEL</p>
+                    </div>
+                    <button class="add-to-cart" data-id="2">+</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Daily Essential Hoodie">
+                <a href="product.html?id=3" class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=900" alt="Daily Essential Hoodie">
+                </a>
+                <div class="product-info">
+                    <div>
+                        <a href="product.html?id=3">
+                            <h3>Daily Essential Hoodie</h3>
+                        </a>
+                        <p>149 GEL</p>
+                    </div>
+                    <button class="add-to-cart" data-id="3">+</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="story" id="about">
+        <div class="story-content">
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+            <h2>LESS, BUT<br>BETTER.</h2>
+            <p>
+                NOIRÉ is built around simplicity, confidence and
+                everyday essentials. Clean design. Strong identity.
+                No unnecessary noise.
+            </p>
+            <a href="#new">DISCOVER NOIRÉ</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">NOIRÉ.</div>
+        <p>Modern essentials for everyday life.</p>
+        <p>© 2026 NOIRÉ. All rights reserved.</p>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Bag</h2>
+            <button id="closeCart">×</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">0.00 GEL</strong>
+            </div>
+            <button id="checkoutBtn">PROCEED TO CHECKOUT</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
