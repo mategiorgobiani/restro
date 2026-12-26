@@ -1,6 +1,5 @@
 
-const API_URL = "http://localhost:3000/api/auth";
-
+const API_URL = "https://backenddddddddddd.vercel.app/api/auth";
 const registerForm = document.getElementById("registerForm");
 const loginForm = document.getElementById("loginForm");
 
