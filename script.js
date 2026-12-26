@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://backenddddddddddd.vercel.app/api/auth";
 
 let products = [];
 let cart = JSON.parse(localStorage.getItem("noireCart")) || [];

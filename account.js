@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://backenddddddddddd.vercel.app/api/auth";
 const token = localStorage.getItem("noireToken");
 
 const accountName = document.getElementById("accountName");
