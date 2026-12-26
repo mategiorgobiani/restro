@@ -11,33 +11,7 @@ require("dotenv").config();
 const db = require("./database");
 
 const app = express();
-// Allow NOIRÉ frontend to access the backend
-app.use((req, res, next) => {
-    const allowedOrigins = [
-        "https://restro-liart.vercel.app"
-    ];
 
-    const origin = req.headers.origin;
-
-    if (allowedOrigins.includes(origin)) {
-        res.setHeader("Access-Control-Allow-Origin", origin);
-        res.setHeader("Vary", "Origin");
-        res.setHeader(
-            "Access-Control-Allow-Methods",
-            "GET, POST, PUT, PATCH, DELETE, OPTIONS"
-        );
-        res.setHeader(
-            "Access-Control-Allow-Headers",
-            "Content-Type, Authorization"
-        );
-    }
-
-    if (req.method === "OPTIONS") {
-        return res.sendStatus(204);
-    }
-
-    next();
-});
 const PORT = process.env.PORT || 3000;
 const PUBLIC_BASE_URL = (
     process.env.PUBLIC_BASE_URL || `http://localhost:${PORT}`
@@ -50,8 +24,10 @@ const PUBLIC_BASE_URL = (
 const allowedOrigins = [
     "http://localhost:5500",
     "http://127.0.0.1:5500",
+    "https://restro-liart.vercel.app",
     process.env.STORE_URL
-].filter(Boolean).flatMap(value =>
+]
+.filter(Boolean).flatMap(value =>
     value.split(",").map(origin => origin.trim()).filter(Boolean)
 );
 
